@@ -1,0 +1,16 @@
+{
+  "name": "Malomerdő Panzió – Foglalás",
+  "short_name": "Malomerdő",
+  "description": "Malomerdő Panzió foglalási rendszer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e3a14",
+  "theme_color": "#1e3a14",
+  "lang": "hu",
+  "icons": [
+    { "src": "favicon-32.png",       "sizes": "32x32",   "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-192.png",         "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png",         "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

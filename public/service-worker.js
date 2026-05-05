@@ -1,0 +1,1 @@
+const CACHE_NAME="malomerdo-v8-1777960654";self.addEventListener("install",e=>{self.skipWaiting()});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.map(c=>caches.delete(c)))));self.clients.claim()});self.addEventListener("fetch",e=>{e.respondWith(fetch(e.request))});
